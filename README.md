@@ -28,3 +28,6 @@
 - Java17
 - Maven
 
+## NOTE
+You can test the lambda function. But when Integrated with API Gateway you will get an error. because we are not passing the valid input in json.
+
