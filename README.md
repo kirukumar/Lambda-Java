@@ -5,6 +5,7 @@
 ## Functions
 
 - **firstLambdaFnc**: returns a Simple String to the user whenever this lambda is invoked.
+- - **NoInputFnc**: returns a Simple String to the user whenever this lambda is invoked, no input is required.
 
 ## Setup
 1. Clone the repository:
